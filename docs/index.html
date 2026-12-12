@@ -118,12 +118,15 @@ footer{padding-block:1.35rem;border-top:1px solid var(--line);font-size:.9375rem
 <article class="card"><h3>Intel</h3><p>Download the <a href="https://github.com/maxai-6/profile-tabs/releases/download/v0.3.12/Profile-Tabs-0.3.12-x86_64.dmg">x86_64 DMG</a> if About This Mac shows an Intel processor.</p></article>
 </div>
 <p class="availability"><a href="https://github.com/maxai-6/profile-tabs/releases/tag/v0.3.12">View release notes on GitHub</a>. Download the DMG for the first installation. These builds are not Apple notarized.</p>
-<details><summary>Install and open Profile Tabs</summary>
+<details open><summary>Install and open Profile Tabs</summary>
 <ol>
-<li>Open the DMG for your Mac and drag <strong>Profile Tabs.app</strong> into <strong>Applications</strong>.</li>
-<li>Open the app from Applications. If macOS blocks the first launch of the non-notarized build, dismiss the alert and open <strong>System Settings › Privacy &amp; Security</strong>.</li>
-<li>Select <strong>Open Anyway</strong> for Profile Tabs and confirm. <a href="https://support.apple.com/en-us/102445">See Apple’s instructions</a>.</li>
+<li>Quit Profile Tabs if it is open. Open the DMG for your Mac and drag <strong>Profile Tabs.app</strong> into <strong>Applications</strong>, replacing the old copy.</li>
+<li>Open the app from Applications. If macOS says “Profile Tabs” Not Opened, choose <strong>Done</strong>. Do not choose Move to Trash.</li>
+<li>Open <strong>Terminal</strong>, paste this command and press Return. It removes the download block macOS puts on non-notarized apps, then opens Profile Tabs:
+<pre class="card"><code>xattr -dr com.apple.quarantine "/Applications/Profile Tabs.app" &amp;&amp; open "/Applications/Profile Tabs.app"</code></pre></li>
 </ol>
+<p>Without Terminal: after choosing Done, open <strong>System Settings › Privacy &amp; Security</strong>, select <strong>Open Anyway</strong> for Profile Tabs and confirm. <a href="https://support.apple.com/en-us/102445">See Apple’s instructions</a>.</p>
+<p>Repeat this after installing each new version. Use the command only for DMGs downloaded from this page or the official GitHub releases.</p>
 <p>Starting with version 0.3.3, open Settings → Updates → Check for Updates and choose Install and Restart when a new release is ready.</p>
 </details>
 </section>
