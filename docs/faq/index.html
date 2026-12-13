@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile Tabs FAQ: multiple accounts, proxies, VPN, Always Live and install help</title>
+<meta name="description" content="Answers about Profile Tabs for Mac: free download, Apple Silicon and Intel, opening past the Apple warning, proxies, VPN extensions, Always Live and AI agents.">
+<link rel="canonical" href="https://maxai-6.github.io/profile-tabs/faq/">
+<link rel="alternate" hreflang="en" href="https://maxai-6.github.io/profile-tabs/faq/"><link rel="alternate" hreflang="vi" href="https://maxai-6.github.io/profile-tabs/vi/#hoi-dap">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Profile Tabs">
+<meta property="og:title" content="Profile Tabs FAQ: multiple accounts, proxies, VPN, Always Live and install help">
+<meta property="og:description" content="Answers about Profile Tabs for Mac: free download, Apple Silicon and Intel, opening past the Apple warning, proxies, VPN extensions, Always Live and AI agents.">
+<meta property="og:url" content="https://maxai-6.github.io/profile-tabs/faq/">
+<link rel="icon" href="../icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Profile Tabs?", "acceptedAnswer": {"@type": "Answer", "text": "A free macOS browser built on Chromium where every tab is a separate profile with its own cookies, sign-ins and site data. You can stay signed in to many accounts on the same website in one window."}}, {"@type": "Question", "name": "Is Profile Tabs free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download it from this website or the GitHub releases page."}}, {"@type": "Question", "name": "Which Macs does it support?", "acceptedAnswer": {"@type": "Answer", "text": "macOS 13 or later on Apple Silicon (arm64 DMG) and Intel (x86_64 DMG)."}}, {"@type": "Question", "name": "Why does macOS say Apple could not verify Profile Tabs?", "acceptedAnswer": {"@type": "Answer", "text": "The app is not notarized by Apple yet. Choose Done, then run xattr -dr com.apple.quarantine \"/Applications/Profile Tabs.app\" &amp;&amp; open \"/Applications/Profile Tabs.app\" in Terminal, or use Open Anyway in System Settings › Privacy &amp; Security. See the install guide."}}, {"@type": "Question", "name": "Can each profile use a different proxy or VPN?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each profile can have its own HTTP proxy with optional username and password. You can also add a VPN extension, such as Surfshark, to every profile and sign in separately in each one."}}, {"@type": "Question", "name": "How do I keep a profile signed in while I work in other tabs?", "acceptedAnswer": {"@type": "Answer", "text": "Turn on Always Live for the profile. Its page stays active in the background, receives a short simulated mouse movement every 30 seconds, and can reload every 1, 5, 15 or 30 minutes."}}, {"@type": "Question", "name": "Can I copy a profile with its sign-in?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Right-click the tab and choose Duplicate Profile. The copy keeps locally stored sign-ins and opens the same address, with its own browsing data from then on."}}, {"@type": "Question", "name": "Does Profile Tabs work with AI agents?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Connect OpenCode, Claude Code or Codex in Settings › AI Agents, then type /profile-tabs (or $profile-tabs in Codex). See AI agents."}}, {"@type": "Question", "name": "Where are my profiles stored?", "acceptedAnswer": {"@type": "Answer", "text": "On your Mac in ~/Library/Application Support/Profile Tabs. Updating the app keeps them."}}, {"@type": "Question", "name": "How do I update?", "acceptedAnswer": {"@type": "Answer", "text": "Download the latest DMG, quit Profile Tabs and replace the app in Applications, then open it again."}}]}</script>
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#132b23;background:#f7f9f4;line-height:1.55;--green:#174b38;--line:#cfdcd2;--muted:#436154}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:var(--green);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid #0b7051;outline-offset:4px}
+.wrap{width:min(1120px, calc(100% - 2.5rem));margin:auto}
+header{border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:.65rem 1.5rem;min-height:4.5rem;padding-block:.55rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.65rem;color:inherit;text-decoration:none;font-weight:750}
+.brand img{width:2rem;height:2rem}
+nav{display:flex;gap:.55rem 1.3rem;flex-wrap:wrap}
+nav a{font-size:.9375rem;text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr);align-items:center;gap:clamp(2rem,5vw,5rem);padding-block:clamp(3rem,8vw,7rem)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.75rem,6.4vw,5rem);line-height:.99;letter-spacing:-.065em;max-width:12ch}
+h2{font-size:clamp(2rem,4vw,3rem);line-height:1.04;letter-spacing:-.045em}
+h3{font-size:1.125rem}
+.hero p{margin:1.3rem 0 1.55rem;color:var(--muted);font-size:1.125rem;max-width:39ch}
+.button{display:inline-flex;align-items:center;min-height:3rem;padding:.56rem 1.05rem;border-radius:.55rem;background:var(--green);color:white;font-weight:680;text-decoration:none}
+.button:hover{background:#0d3929}
+.compat{display:block;color:var(--muted);font-size:.875rem;margin-top:.8rem}
+.demo{margin:0;min-width:0}
+.frame{background:#fdfefc;border:1px solid #b6cdbf;border-radius:1rem;overflow:hidden;box-shadow:0 1.125rem 2.5rem #234b3426}
+.titlebar,.tabs,.address{display:flex;align-items:center;gap:.55rem;padding:.62rem .8rem}
+.titlebar{background:#edf4ee;font-size:.875rem;font-weight:650}
+.lights{width:2.25rem;height:.6rem;background:radial-gradient(circle at .3rem 50%,#e58677 .27rem,transparent .3rem),radial-gradient(circle at 1.1rem 50%,#ceae58 .27rem,transparent .3rem),radial-gradient(circle at 1.9rem 50%,#70ad83 .27rem,transparent .3rem)}
+.tabs{background:#dcece0;font-size:.875rem;flex-wrap:wrap}
+.tab{padding:.25rem .6rem;border-radius:.4rem}
+.tab.current{background:#fff;font-weight:700}
+.address span{display:block;min-width:0;width:100%;padding:.3rem .65rem;border:1px solid var(--line);border-radius:.35rem;font-size:.8125rem;color:var(--muted)}
+.example{background:#184b38;color:white;min-height:14rem;display:grid;place-items:center;padding:1.15rem}
+.session{background:#f6fbf6;color:#17382b;width:min(100%,17rem);padding:1rem;border-radius:.8rem}
+.session small{color:var(--muted);display:block;margin-top:.25rem;font-size:.875rem}
+figcaption{color:var(--muted);font-size:.875rem;margin-top:.8rem}
+.section{border-top:1px solid var(--line);padding-block:clamp(2.5rem,5vw,4rem)}
+.features,.downloads{display:grid;gap:1.35rem;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1.6rem}
+.features article{border-top:2px solid #78aa91;padding-top:1rem}
+.features p,.card p,.availability{color:var(--muted);margin-top:.4rem}
+.downloads{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{padding:1rem 1.15rem;border:1px solid var(--line);background:#fff;border-radius:.65rem}
+.availability{margin:1rem 0}
+details{margin-top:1rem;border-top:1px solid var(--line);padding-top:1rem}
+summary{cursor:pointer;font-weight:675}
+ol{padding-inline-start:1.35rem}
+pre{overflow-x:auto;font-size:.8125rem;margin:.6rem 0}
+pre code{white-space:pre}
+footer{padding-block:1.35rem;border-top:1px solid var(--line);font-size:.9375rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.features{grid-template-columns:1fr}.hero p{max-width:45ch}}
+@media(max-width:430px){.downloads{grid-template-columns:1fr}.wrap{width:calc(100% - 1.75rem)}}
+
+.page{max-width:760px;padding-block:clamp(2rem,5vw,3.5rem)}
+.page h1{font-size:clamp(2rem,4.5vw,3rem);line-height:1.05;letter-spacing:-.04em;max-width:none}
+.page h2{font-size:1.5rem;margin-top:2.2rem;letter-spacing:-.02em}
+.page p,.page li{color:#2c4439}
+.page p{margin:.8rem 0}
+.page ol,.page ul{padding-inline-start:1.35rem}
+.page li{margin:.35rem 0}
+.lead{font-size:1.125rem;color:var(--muted)!important}
+pre{overflow-x:auto;font-size:.8125rem;background:#fff;border:1px solid var(--line);border-radius:.6rem;padding:.8rem 1rem}
+code{font-size:.92em}
+.cta{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0}
+.button.light{background:#fff;color:var(--green);border:1px solid var(--line)}
+.faq dt{font-weight:700;margin-top:1.3rem}
+.faq dd{margin:.35rem 0 0;color:#2c4439}
+.crumbs{font-size:.875rem;color:var(--muted);margin-bottom:.6rem}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32">Profile Tabs</a>
+<nav aria-label="Main navigation"><a href="../#downloads">Download</a><a href="../install/">Install guide</a><a href="../ai-agents/">AI agents</a><a href="../faq/">FAQ</a><a href="../vi/">Tiếng Việt</a></nav>
+</div></header>
+<main class="wrap page">
+<p class="crumbs"><a href="../">Profile Tabs</a> › FAQ</p><h1>Profile Tabs questions and answers</h1><div class="cta"><a class="button" href="https://github.com/maxai-6/profile-tabs/releases/download/v0.3.15/Profile-Tabs-0.3.15-arm64.dmg">Download for Apple Silicon</a>
+<a class="button light" href="https://github.com/maxai-6/profile-tabs/releases/download/v0.3.15/Profile-Tabs-0.3.15-x86_64.dmg">Download for Intel Mac</a></div>
+<p class="compat">Version 0.3.15 · macOS 13 or later · Free · <a href="https://github.com/maxai-6/profile-tabs/releases/latest">Release notes</a></p><dl class="faq"><dt>What is Profile Tabs?</dt><dd>A free macOS browser built on Chromium where every tab is a separate profile with its own cookies, sign-ins and site data. You can stay signed in to many accounts on the same website in one window.</dd><dt>Is Profile Tabs free?</dt><dd>Yes. Download it from this website or the GitHub releases page.</dd><dt>Which Macs does it support?</dt><dd>macOS 13 or later on Apple Silicon (arm64 DMG) and Intel (x86_64 DMG).</dd><dt>Why does macOS say Apple could not verify Profile Tabs?</dt><dd>The app is not notarized by Apple yet. Choose Done, then run <code>xattr -dr com.apple.quarantine "/Applications/Profile Tabs.app" &amp;&amp; open "/Applications/Profile Tabs.app"</code> in Terminal, or use Open Anyway in System Settings › Privacy &amp; Security. See the <a href="../install/">install guide</a>.</dd><dt>Can each profile use a different proxy or VPN?</dt><dd>Yes. Each profile can have its own HTTP proxy with optional username and password. You can also add a VPN extension, such as Surfshark, to every profile and sign in separately in each one.</dd><dt>How do I keep a profile signed in while I work in other tabs?</dt><dd>Turn on Always Live for the profile. Its page stays active in the background, receives a short simulated mouse movement every 30 seconds, and can reload every 1, 5, 15 or 30 minutes.</dd><dt>Can I copy a profile with its sign-in?</dt><dd>Yes. Right-click the tab and choose Duplicate Profile. The copy keeps locally stored sign-ins and opens the same address, with its own browsing data from then on.</dd><dt>Does Profile Tabs work with AI agents?</dt><dd>Yes. Connect OpenCode, Claude Code or Codex in Settings › AI Agents, then type /profile-tabs (or $profile-tabs in Codex). See <a href="../ai-agents/">AI agents</a>.</dd><dt>Where are my profiles stored?</dt><dd>On your Mac in ~/Library/Application Support/Profile Tabs. Updating the app keeps them.</dd><dt>How do I update?</dt><dd>Download the latest DMG, quit Profile Tabs and replace the app in Applications, then open it again.</dd></dl>
+</main>
+<footer><div class="wrap">Profile Tabs <span aria-hidden="true">·</span> macOS <span aria-hidden="true">·</span> <a href="https://github.com/maxai-6/profile-tabs/releases/latest">Releases</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tải Profile Tabs cho Mac miễn phí – nhiều tài khoản, profile trình duyệt riêng trong một cửa sổ</title>
+<meta name="description" content="Tải Profile Tabs cho macOS (chip Apple và Intel): đăng nhập nhiều tài khoản cùng một website, mỗi tab một profile Chromium riêng, proxy riêng, VPN, Luôn Live, dùng với AI agent.">
+<link rel="canonical" href="https://maxai-6.github.io/profile-tabs/vi/">
+<link rel="alternate" hreflang="vi" href="https://maxai-6.github.io/profile-tabs/vi/"><link rel="alternate" hreflang="en" href="https://maxai-6.github.io/profile-tabs/"><link rel="alternate" hreflang="x-default" href="https://maxai-6.github.io/profile-tabs/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Profile Tabs">
+<meta property="og:title" content="Tải Profile Tabs cho Mac miễn phí – nhiều tài khoản, profile trình duyệt riêng trong một cửa sổ">
+<meta property="og:description" content="Tải Profile Tabs cho macOS (chip Apple và Intel): đăng nhập nhiều tài khoản cùng một website, mỗi tab một profile Chromium riêng, proxy riêng, VPN, Luôn Live, dùng với AI agent.">
+<meta property="og:url" content="https://maxai-6.github.io/profile-tabs/vi/">
+<link rel="icon" href="../icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Profile Tabs là gì?", "acceptedAnswer": {"@type": "Answer", "text": "Trình duyệt miễn phí cho macOS, dựa trên Chromium. Mỗi tab là một profile riêng với cookie và phiên đăng nhập riêng, nên bạn dùng được nhiều tài khoản cùng một website trong một cửa sổ."}}, {"@type": "Question", "name": "Có mất phí không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Tải miễn phí ngay trên trang này."}}, {"@type": "Question", "name": "Máy Mac nào dùng được?", "acceptedAnswer": {"@type": "Answer", "text": "macOS 13 trở lên, cả chip Apple (M1–M4, file arm64) và Intel (file x86_64)."}}, {"@type": "Question", "name": "Vì sao macOS báo không xác minh được Profile Tabs?", "acceptedAnswer": {"@type": "Answer", "text": "Ứng dụng chưa được Apple notarize. Bấm Xong, rồi chạy lệnh xattr -dr com.apple.quarantine \"/Applications/Profile Tabs.app\" &amp;&amp; open \"/Applications/Profile Tabs.app\" trong Terminal, hoặc vào Cài đặt hệ thống › Quyền riêng tư &amp; Bảo mật › Vẫn mở."}}, {"@type": "Question", "name": "Mỗi profile dùng proxy hoặc VPN riêng được không?", "acceptedAnswer": {"@type": "Answer", "text": "Được. Mỗi profile có proxy HTTP riêng (có tên đăng nhập, mật khẩu). Bạn cũng có thể cài extension VPN như Surfshark cho mọi profile và đăng nhập riêng ở từng profile."}}, {"@type": "Question", "name": "Giữ profile luôn đăng nhập khi làm việc ở tab khác?", "acceptedAnswer": {"@type": "Answer", "text": "Bật Luôn Live cho profile đó: trang vẫn hoạt động khi chạy nền, có rê chuột giả lập mỗi 30 giây và tự tải lại mỗi 1, 5, 15 hoặc 30 phút."}}, {"@type": "Question", "name": "Dùng với AI agent được không?", "acceptedAnswer": {"@type": "Answer", "text": "Được. Vào Settings › AI Agents, bấm Connect All Agents, rồi gõ /profile-tabs trong Claude Code hoặc OpenCode, $profile-tabs trong Codex."}}]}</script>
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#132b23;background:#f7f9f4;line-height:1.55;--green:#174b38;--line:#cfdcd2;--muted:#436154}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:var(--green);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid #0b7051;outline-offset:4px}
+.wrap{width:min(1120px, calc(100% - 2.5rem));margin:auto}
+header{border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:.65rem 1.5rem;min-height:4.5rem;padding-block:.55rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.65rem;color:inherit;text-decoration:none;font-weight:750}
+.brand img{width:2rem;height:2rem}
+nav{display:flex;gap:.55rem 1.3rem;flex-wrap:wrap}
+nav a{font-size:.9375rem;text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr);align-items:center;gap:clamp(2rem,5vw,5rem);padding-block:clamp(3rem,8vw,7rem)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.75rem,6.4vw,5rem);line-height:.99;letter-spacing:-.065em;max-width:12ch}
+h2{font-size:clamp(2rem,4vw,3rem);line-height:1.04;letter-spacing:-.045em}
+h3{font-size:1.125rem}
+.hero p{margin:1.3rem 0 1.55rem;color:var(--muted);font-size:1.125rem;max-width:39ch}
+.button{display:inline-flex;align-items:center;min-height:3rem;padding:.56rem 1.05rem;border-radius:.55rem;background:var(--green);color:white;font-weight:680;text-decoration:none}
+.button:hover{background:#0d3929}
+.compat{display:block;color:var(--muted);font-size:.875rem;margin-top:.8rem}
+.demo{margin:0;min-width:0}
+.frame{background:#fdfefc;border:1px solid #b6cdbf;border-radius:1rem;overflow:hidden;box-shadow:0 1.125rem 2.5rem #234b3426}
+.titlebar,.tabs,.address{display:flex;align-items:center;gap:.55rem;padding:.62rem .8rem}
+.titlebar{background:#edf4ee;font-size:.875rem;font-weight:650}
+.lights{width:2.25rem;height:.6rem;background:radial-gradient(circle at .3rem 50%,#e58677 .27rem,transparent .3rem),radial-gradient(circle at 1.1rem 50%,#ceae58 .27rem,transparent .3rem),radial-gradient(circle at 1.9rem 50%,#70ad83 .27rem,transparent .3rem)}
+.tabs{background:#dcece0;font-size:.875rem;flex-wrap:wrap}
+.tab{padding:.25rem .6rem;border-radius:.4rem}
+.tab.current{background:#fff;font-weight:700}
+.address span{display:block;min-width:0;width:100%;padding:.3rem .65rem;border:1px solid var(--line);border-radius:.35rem;font-size:.8125rem;color:var(--muted)}
+.example{background:#184b38;color:white;min-height:14rem;display:grid;place-items:center;padding:1.15rem}
+.session{background:#f6fbf6;color:#17382b;width:min(100%,17rem);padding:1rem;border-radius:.8rem}
+.session small{color:var(--muted);display:block;margin-top:.25rem;font-size:.875rem}
+figcaption{color:var(--muted);font-size:.875rem;margin-top:.8rem}
+.section{border-top:1px solid var(--line);padding-block:clamp(2.5rem,5vw,4rem)}
+.features,.downloads{display:grid;gap:1.35rem;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1.6rem}
+.features article{border-top:2px solid #78aa91;padding-top:1rem}
+.features p,.card p,.availability{color:var(--muted);margin-top:.4rem}
+.downloads{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{padding:1rem 1.15rem;border:1px solid var(--line);background:#fff;border-radius:.65rem}
+.availability{margin:1rem 0}
+details{margin-top:1rem;border-top:1px solid var(--line);padding-top:1rem}
+summary{cursor:pointer;font-weight:675}
+ol{padding-inline-start:1.35rem}
+pre{overflow-x:auto;font-size:.8125rem;margin:.6rem 0}
+pre code{white-space:pre}
+footer{padding-block:1.35rem;border-top:1px solid var(--line);font-size:.9375rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.features{grid-template-columns:1fr}.hero p{max-width:45ch}}
+@media(max-width:430px){.downloads{grid-template-columns:1fr}.wrap{width:calc(100% - 1.75rem)}}
+
+.page{max-width:760px;padding-block:clamp(2rem,5vw,3.5rem)}
+.page h1{font-size:clamp(2rem,4.5vw,3rem);line-height:1.05;letter-spacing:-.04em;max-width:none}
+.page h2{font-size:1.5rem;margin-top:2.2rem;letter-spacing:-.02em}
+.page p,.page li{color:#2c4439}
+.page p{margin:.8rem 0}
+.page ol,.page ul{padding-inline-start:1.35rem}
+.page li{margin:.35rem 0}
+.lead{font-size:1.125rem;color:var(--muted)!important}
+pre{overflow-x:auto;font-size:.8125rem;background:#fff;border:1px solid var(--line);border-radius:.6rem;padding:.8rem 1rem}
+code{font-size:.92em}
+.cta{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0}
+.button.light{background:#fff;color:var(--green);border:1px solid var(--line)}
+.faq dt{font-weight:700;margin-top:1.3rem}
+.faq dd{margin:.35rem 0 0;color:#2c4439}
+.crumbs{font-size:.875rem;color:var(--muted);margin-bottom:.6rem}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32">Profile Tabs</a>
+<nav aria-label="Main navigation"><a href="#cai-dat">Tải về</a><a href="#ai-agent">AI agent</a><a href="#hoi-dap">Hỏi đáp</a><a href="../">English</a></nav>
+</div></header>
+<main class="wrap page">
+<h1>Profile Tabs cho Mac – dùng nhiều tài khoản trên cùng một website trong một cửa sổ</h1>
+<p class="lead">Mỗi tab là một profile Chromium riêng với cookie, phiên đăng nhập, proxy và extension riêng. Miễn phí cho máy Mac chip Apple và Intel.</p>
+<div class="cta"><a class="button" href="https://github.com/maxai-6/profile-tabs/releases/download/v0.3.15/Profile-Tabs-0.3.15-arm64.dmg">Tải cho Apple Silicon (M1–M4)</a>
+<a class="button light" href="https://github.com/maxai-6/profile-tabs/releases/download/v0.3.15/Profile-Tabs-0.3.15-x86_64.dmg">Tải cho Mac Intel</a></div>
+<p class="compat">Phiên bản 0.3.15 · macOS 13 trở lên · Miễn phí · <a href="https://github.com/maxai-6/profile-tabs/releases/latest">Ghi chú phát hành</a></p>
+<h2>Tính năng</h2>
+<ul><li><strong>Nhiều tài khoản cùng lúc</strong>: đăng nhập nhiều tài khoản Facebook, Google, Shopee, TikTok… cùng một website, mỗi tab một tài khoản.</li>
+<li><strong>Nhóm profile</strong>: đặt tên, màu, gom nhóm và lọc theo nhóm.</li>
+<li><strong>Proxy riêng cho từng profile</strong>: proxy HTTP có tên đăng nhập và mật khẩu.</li>
+<li><strong>Extension cho mọi profile</strong>: dán link Chrome Web Store, ví dụ VPN Surfshark, là mọi profile đều có.</li>
+<li><strong>Luôn Live</strong>: giữ profile chạy nền không bị đăng xuất, rê chuột giả lập và tự tải lại theo chu kỳ.</li>
+<li><strong>Nhân bản profile</strong> giữ nguyên phiên đăng nhập.</li>
+<li><strong>AI agent</strong>: điều khiển profile bằng OpenCode, Claude Code, Codex và đặt lịch chạy tự động.</li></ul>
+<h2 id="cai-dat">Cài đặt</h2>
+<ol><li>Tải file DMG đúng loại máy: chip Apple thì chọn <strong>Apple Silicon</strong>, chip Intel thì chọn <strong>Intel</strong> (xem trong menu Apple › Giới thiệu về máy Mac này).</li>
+<li>Mở file DMG, kéo <strong>Profile Tabs.app</strong> vào <strong>Applications</strong>.</li>
+<li>Nếu macOS báo <em>“Profile Tabs” chưa được mở</em>, bấm <strong>Xong</strong> (đừng bấm Chuyển vào Thùng rác), mở <strong>Terminal</strong>, dán lệnh sau rồi nhấn Return:
+<pre><code>xattr -dr com.apple.quarantine "/Applications/Profile Tabs.app" &amp;&amp; open "/Applications/Profile Tabs.app"</code></pre></li>
+<li>Bấm <strong>+</strong> trên thanh tab để tạo profile mới.</li></ol>
+<p>Khi có bản mới: tải DMG mới, thoát app, kéo thay bản cũ và chạy lại lệnh trên. Profile và phiên đăng nhập được giữ nguyên.</p>
+<h2 id="ai-agent">Dùng với AI agent</h2>
+<p>Vào <strong>Settings › AI Agents</strong>, bấm <strong>Connect All Agents</strong>. Mở phiên mới trong Claude Code hoặc OpenCode và gõ <code>/profile-tabs</code> (Codex: <code>$profile-tabs</code>), ví dụ:</p>
+<pre><code>/profile-tabs mở các profile nhóm Shop và báo đơn hàng mới
+/profile-tabs mỗi sáng 8:00 kiểm tra hộp thư ở profile Work</code></pre>
+<p>Kịch bản theo lịch chạy nền khi Profile Tabs đang mở, chỉ dùng công cụ của Profile Tabs. Xem kết quả trong Settings › AI Agents. <a href="../ai-agents/">Chi tiết (tiếng Anh)</a></p>
+<h2 id="hoi-dap">Hỏi đáp</h2>
+<dl class="faq"><dt>Profile Tabs là gì?</dt><dd>Trình duyệt miễn phí cho macOS, dựa trên Chromium. Mỗi tab là một profile riêng với cookie và phiên đăng nhập riêng, nên bạn dùng được nhiều tài khoản cùng một website trong một cửa sổ.</dd><dt>Có mất phí không?</dt><dd>Không. Tải miễn phí ngay trên trang này.</dd><dt>Máy Mac nào dùng được?</dt><dd>macOS 13 trở lên, cả chip Apple (M1–M4, file arm64) và Intel (file x86_64).</dd><dt>Vì sao macOS báo không xác minh được Profile Tabs?</dt><dd>Ứng dụng chưa được Apple notarize. Bấm Xong, rồi chạy lệnh <code>xattr -dr com.apple.quarantine "/Applications/Profile Tabs.app" &amp;&amp; open "/Applications/Profile Tabs.app"</code> trong Terminal, hoặc vào Cài đặt hệ thống › Quyền riêng tư &amp; Bảo mật › Vẫn mở.</dd><dt>Mỗi profile dùng proxy hoặc VPN riêng được không?</dt><dd>Được. Mỗi profile có proxy HTTP riêng (có tên đăng nhập, mật khẩu). Bạn cũng có thể cài extension VPN như Surfshark cho mọi profile và đăng nhập riêng ở từng profile.</dd><dt>Giữ profile luôn đăng nhập khi làm việc ở tab khác?</dt><dd>Bật Luôn Live cho profile đó: trang vẫn hoạt động khi chạy nền, có rê chuột giả lập mỗi 30 giây và tự tải lại mỗi 1, 5, 15 hoặc 30 phút.</dd><dt>Dùng với AI agent được không?</dt><dd>Được. Vào Settings › AI Agents, bấm Connect All Agents, rồi gõ /profile-tabs trong Claude Code hoặc OpenCode, $profile-tabs trong Codex.</dd></dl>
+</main>
+<footer><div class="wrap">Profile Tabs <span aria-hidden="true">·</span> macOS <span aria-hidden="true">·</span> <a href="https://github.com/maxai-6/profile-tabs/releases/latest">Releases</a></div></footer>
+</body>
+</html>

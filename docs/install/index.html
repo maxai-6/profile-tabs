@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to install and open Profile Tabs on Mac (Apple Silicon and Intel)</title>
+<meta name="description" content="Step-by-step: download Profile Tabs for macOS, install it, open it past the Apple verification warning, create profiles and update.">
+<link rel="canonical" href="https://maxai-6.github.io/profile-tabs/install/">
+<link rel="alternate" hreflang="en" href="https://maxai-6.github.io/profile-tabs/install/"><link rel="alternate" hreflang="vi" href="https://maxai-6.github.io/profile-tabs/vi/#cai-dat">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Profile Tabs">
+<meta property="og:title" content="How to install and open Profile Tabs on Mac (Apple Silicon and Intel)">
+<meta property="og:description" content="Step-by-step: download Profile Tabs for macOS, install it, open it past the Apple verification warning, create profiles and update.">
+<meta property="og:url" content="https://maxai-6.github.io/profile-tabs/install/">
+<link rel="icon" href="../icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Install and open Profile Tabs on a Mac", "step": [{"@type": "HowToStep", "name": "Download", "text": "Download the arm64 DMG for Apple Silicon or the x86_64 DMG for Intel."}, {"@type": "HowToStep", "name": "Install", "text": "Open the DMG and drag Profile Tabs.app into Applications."}, {"@type": "HowToStep", "name": "Open", "text": "If macOS blocks it, choose Done and run: xattr -dr com.apple.quarantine \"/Applications/Profile Tabs.app\" && open \"/Applications/Profile Tabs.app\""}, {"@type": "HowToStep", "name": "Create profiles", "text": "Choose + in the tab bar to add a profile with its own cookies and sign-ins."}]}</script>
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#132b23;background:#f7f9f4;line-height:1.55;--green:#174b38;--line:#cfdcd2;--muted:#436154}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:var(--green);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid #0b7051;outline-offset:4px}
+.wrap{width:min(1120px, calc(100% - 2.5rem));margin:auto}
+header{border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:.65rem 1.5rem;min-height:4.5rem;padding-block:.55rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.65rem;color:inherit;text-decoration:none;font-weight:750}
+.brand img{width:2rem;height:2rem}
+nav{display:flex;gap:.55rem 1.3rem;flex-wrap:wrap}
+nav a{font-size:.9375rem;text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr);align-items:center;gap:clamp(2rem,5vw,5rem);padding-block:clamp(3rem,8vw,7rem)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.75rem,6.4vw,5rem);line-height:.99;letter-spacing:-.065em;max-width:12ch}
+h2{font-size:clamp(2rem,4vw,3rem);line-height:1.04;letter-spacing:-.045em}
+h3{font-size:1.125rem}
+.hero p{margin:1.3rem 0 1.55rem;color:var(--muted);font-size:1.125rem;max-width:39ch}
+.button{display:inline-flex;align-items:center;min-height:3rem;padding:.56rem 1.05rem;border-radius:.55rem;background:var(--green);color:white;font-weight:680;text-decoration:none}
+.button:hover{background:#0d3929}
+.compat{display:block;color:var(--muted);font-size:.875rem;margin-top:.8rem}
+.demo{margin:0;min-width:0}
+.frame{background:#fdfefc;border:1px solid #b6cdbf;border-radius:1rem;overflow:hidden;box-shadow:0 1.125rem 2.5rem #234b3426}
+.titlebar,.tabs,.address{display:flex;align-items:center;gap:.55rem;padding:.62rem .8rem}
+.titlebar{background:#edf4ee;font-size:.875rem;font-weight:650}
+.lights{width:2.25rem;height:.6rem;background:radial-gradient(circle at .3rem 50%,#e58677 .27rem,transparent .3rem),radial-gradient(circle at 1.1rem 50%,#ceae58 .27rem,transparent .3rem),radial-gradient(circle at 1.9rem 50%,#70ad83 .27rem,transparent .3rem)}
+.tabs{background:#dcece0;font-size:.875rem;flex-wrap:wrap}
+.tab{padding:.25rem .6rem;border-radius:.4rem}
+.tab.current{background:#fff;font-weight:700}
+.address span{display:block;min-width:0;width:100%;padding:.3rem .65rem;border:1px solid var(--line);border-radius:.35rem;font-size:.8125rem;color:var(--muted)}
+.example{background:#184b38;color:white;min-height:14rem;display:grid;place-items:center;padding:1.15rem}
+.session{background:#f6fbf6;color:#17382b;width:min(100%,17rem);padding:1rem;border-radius:.8rem}
+.session small{color:var(--muted);display:block;margin-top:.25rem;font-size:.875rem}
+figcaption{color:var(--muted);font-size:.875rem;margin-top:.8rem}
+.section{border-top:1px solid var(--line);padding-block:clamp(2.5rem,5vw,4rem)}
+.features,.downloads{display:grid;gap:1.35rem;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1.6rem}
+.features article{border-top:2px solid #78aa91;padding-top:1rem}
+.features p,.card p,.availability{color:var(--muted);margin-top:.4rem}
+.downloads{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{padding:1rem 1.15rem;border:1px solid var(--line);background:#fff;border-radius:.65rem}
+.availability{margin:1rem 0}
+details{margin-top:1rem;border-top:1px solid var(--line);padding-top:1rem}
+summary{cursor:pointer;font-weight:675}
+ol{padding-inline-start:1.35rem}
+pre{overflow-x:auto;font-size:.8125rem;margin:.6rem 0}
+pre code{white-space:pre}
+footer{padding-block:1.35rem;border-top:1px solid var(--line);font-size:.9375rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.features{grid-template-columns:1fr}.hero p{max-width:45ch}}
+@media(max-width:430px){.downloads{grid-template-columns:1fr}.wrap{width:calc(100% - 1.75rem)}}
+
+.page{max-width:760px;padding-block:clamp(2rem,5vw,3.5rem)}
+.page h1{font-size:clamp(2rem,4.5vw,3rem);line-height:1.05;letter-spacing:-.04em;max-width:none}
+.page h2{font-size:1.5rem;margin-top:2.2rem;letter-spacing:-.02em}
+.page p,.page li{color:#2c4439}
+.page p{margin:.8rem 0}
+.page ol,.page ul{padding-inline-start:1.35rem}
+.page li{margin:.35rem 0}
+.lead{font-size:1.125rem;color:var(--muted)!important}
+pre{overflow-x:auto;font-size:.8125rem;background:#fff;border:1px solid var(--line);border-radius:.6rem;padding:.8rem 1rem}
+code{font-size:.92em}
+.cta{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0}
+.button.light{background:#fff;color:var(--green);border:1px solid var(--line)}
+.faq dt{font-weight:700;margin-top:1.3rem}
+.faq dd{margin:.35rem 0 0;color:#2c4439}
+.crumbs{font-size:.875rem;color:var(--muted);margin-bottom:.6rem}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32">Profile Tabs</a>
+<nav aria-label="Main navigation"><a href="../#downloads">Download</a><a href="../install/">Install guide</a><a href="../ai-agents/">AI agents</a><a href="../faq/">FAQ</a><a href="../vi/">Tiếng Việt</a></nav>
+</div></header>
+<main class="wrap page">
+<p class="crumbs"><a href="../">Profile Tabs</a> › Install guide</p>
+<h1>How to install and open Profile Tabs on a Mac</h1>
+<p class="lead">Profile Tabs is a free Mac browser that keeps each tab in its own Chromium profile, so you can stay signed in to many accounts on the same website. These steps take about two minutes.</p>
+<div class="cta"><a class="button" href="https://github.com/maxai-6/profile-tabs/releases/download/v0.3.15/Profile-Tabs-0.3.15-arm64.dmg">Download for Apple Silicon</a>
+<a class="button light" href="https://github.com/maxai-6/profile-tabs/releases/download/v0.3.15/Profile-Tabs-0.3.15-x86_64.dmg">Download for Intel Mac</a></div>
+<p class="compat">Version 0.3.15 · macOS 13 or later · Free · <a href="https://github.com/maxai-6/profile-tabs/releases/latest">Release notes</a></p>
+<h2>1. Download the right file</h2>
+<p>Open <strong>Apple menu › About This Mac</strong>. If it shows an Apple chip (M1, M2, M3, M4 or later), download the <strong>arm64</strong> DMG. If it shows an Intel processor, download the <strong>x86_64</strong> DMG.</p>
+<h2>2. Install</h2>
+<ol><li>Quit Profile Tabs if an older version is open.</li>
+<li>Open the DMG and drag <strong>Profile Tabs.app</strong> into <strong>Applications</strong>. Replace the old copy if asked.</li></ol>
+<h2>3. Open it the first time</h2>
+<p>Profile Tabs is not notarized by Apple yet, so macOS may say <em>“Profile Tabs” Not Opened</em> or <em>Apple could not verify “Profile Tabs” is free of malware</em>. Choose <strong>Done</strong> (not Move to Trash), open <strong>Terminal</strong>, paste this command and press Return:</p>
+<pre><code>xattr -dr com.apple.quarantine "/Applications/Profile Tabs.app" &amp;&amp; open "/Applications/Profile Tabs.app"</code></pre>
+<p>The command removes the download flag macOS adds to the app and opens it. Repeat it after installing each new version. Use it only for DMGs from this website or the official GitHub releases.</p>
+<p>Without Terminal: after choosing Done, open <strong>System Settings › Privacy &amp; Security</strong>, scroll to Security, choose <strong>Open Anyway</strong> for Profile Tabs and confirm with your password or Touch ID.</p>
+<h2>4. Create your profiles</h2>
+<ol><li>Choose <strong>+</strong> in the tab bar to add a profile. Each profile has its own cookies, sign-ins and site data.</li>
+<li>Right-click a tab to rename it, give it a color, add it to a group, set a proxy, turn on Always Live, or duplicate it with its sign-in.</li>
+<li>Use <strong>Settings › Extensions</strong> to add a Chrome Web Store extension, such as a VPN, to every profile.</li></ol>
+<h2>Updating</h2>
+<p>Download the new DMG and repeat steps 2 and 3. Your profiles and sign-ins stay in <code>~/Library/Application Support/Profile Tabs</code> and are kept when you update.</p>
+<h2>Troubleshooting</h2>
+<ul><li><strong>macOS asks about a hidden “.dylib” file</strong>: update to 0.3.15 or later, which no longer starts agents in a way macOS flags.</li>
+<li><strong>The app does not open after the command</strong>: check that it is in Applications and that you downloaded the file for your Mac's chip.</li>
+<li><strong>“Profile Tabs is already using this data directory”</strong>: Profile Tabs is already open; switch to it with Command-Tab.</li></ul>
+<p><a href="../faq/">More answers in the FAQ</a> · <a href="../ai-agents/">Use Profile Tabs with AI agents</a></p>
+</main>
+<footer><div class="wrap">Profile Tabs <span aria-hidden="true">·</span> macOS <span aria-hidden="true">·</span> <a href="https://github.com/maxai-6/profile-tabs/releases/latest">Releases</a></div></footer>
+</body>
+</html>
