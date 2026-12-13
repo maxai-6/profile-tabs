@@ -1,0 +1,10 @@
+# Profile Tabs
+
+> A free macOS browser that keeps separate Chromium profiles in one window, so you can stay signed in to many accounts on the same website. Version 0.3.15.
+
+- [Website and downloads](https://maxai-6.github.io/profile-tabs/)
+- [Download for Apple Silicon (arm64 DMG)](https://github.com/maxai-6/profile-tabs/releases/download/v0.3.15/Profile-Tabs-0.3.15-arm64.dmg)
+- [Download for Intel (x86_64 DMG)](https://github.com/maxai-6/profile-tabs/releases/download/v0.3.15/Profile-Tabs-0.3.15-x86_64.dmg)
+- [Release notes](https://github.com/maxai-6/profile-tabs/releases/latest)
+
+Features: separate cookies and sign-ins per profile, profile groups, HTTP proxy per profile, extensions such as VPNs for every profile, Always Live background tabs with auto refresh, and a profile-tabs skill and MCP server for OpenCode, Claude Code and Codex with scheduled scenarios.
